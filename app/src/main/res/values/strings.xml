@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">VolnaNet</string>
+    <string name="dns_server_host">dns.adguard.com</string>
+    <string name="dns_provider_badge">AdGuard DoH</string>
+
+    <string name="state_tap_to_connect">Tap to Connect</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_protected">Protected</string>
+    <string name="state_error">Connection Error</string>
+    <string name="state_tap_to_retry">Tap to Retry</string>
+
+    <string name="stat_label_status">Status</string>
+    <string name="stat_value_active">Active</string>
+    <string name="stat_value_connecting">Syncing</string>
+    <string name="stat_value_off">Off</string>
+    <string name="stat_value_error">Error</string>
+    <string name="stat_label_ads_blocked">Ads Blocked</string>
+
+    <string name="footer_note">Local VPN • Only DNS traffic is filtered</string>
+
+    <string name="cd_toggle_protection_connect">Connect VolnaNet DNS protection</string>
+    <string name="cd_toggle_protection_disconnect">Disconnect VolnaNet DNS protection</string>
+    <string name="cd_reset_counter">Reset ads blocked counter</string>
+    <string name="cd_dns_badge">Encrypted DNS server host</string>
+    <string name="cd_app_logo">VolnaNet logo</string>
+
+    <string name="notification_channel_name">VolnaNet Protection</string>
+    <string name="notification_channel_description">Shows when VolnaNet local DNS ad blocking is active</string>
+    <string name="notification_title_active">VolnaNet Protected</string>
+    <string name="notification_title_connecting">VolnaNet Connecting…</string>
+    <string name="notification_text_active">Filtering DNS via dns.adguard.com • %1$d ads blocked</string>
+    <string name="notification_text_connecting">Establishing local DNS tunnel…</string>
+    <string name="notification_action_disconnect">Disconnect</string>
+
+    <string name="tile_label">VolnaNet</string>
+    <string name="tile_subtitle_active">Protected</string>
+    <string name="tile_subtitle_connecting">Connecting…</string>
+    <string name="tile_subtitle_off">Off</string>
+
+    <string name="error_vpn_permission_denied">VPN permission is required to filter DNS traffic.</string>
+    <string name="error_vpn_establish_failed">Could not establish local VPN interface.</string>
+    <string name="error_notification_permission_info">Enable notifications to see live protection status.</string>
+</resources>
